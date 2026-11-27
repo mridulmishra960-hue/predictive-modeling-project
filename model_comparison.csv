@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1-Score
+Logistic Regression,0.8,0.798,0.798,0.798
+Decision Tree,0.77,0.798,0.717,0.755
+Random Forest,0.77,0.768,0.768,0.768

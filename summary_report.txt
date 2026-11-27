@@ -1,0 +1,18 @@
+PREDICTIVE MODELING - SUMMARY REPORT
+==================================================
+
+Dataset size: 800 customers, 9 features
+Train/Test split: 75% / 25%
+
+Model Comparison:
+                     Accuracy  Precision  Recall  F1-Score
+Logistic Regression      0.80      0.798   0.798     0.798
+Decision Tree            0.77      0.798   0.717     0.755
+Random Forest            0.77      0.768   0.768     0.768
+
+Best performing model: Logistic Regression (Accuracy: 0.8)
+
+Top 3 important features (Random Forest):
+  - Contract: 0.342
+  - MonthlyCharges: 0.137
+  - Tenure: 0.123
